@@ -14,9 +14,9 @@ lulu:~ lstabile$ git config user.email
 lstabile@gmail.com
 ```
 
-# Definir el nombre de la **Rama Principal** como **main**
+# Definir el nombre de la **Rama Principal**
 
-Otros nombres utilizados son, aparte de main, trunk y development.
+Otros nombres utilizados son, aparte de **main**, trunk y development.
 
 ```console
 lulu:~ lstabile$ git config --global init.defaultBranch main
