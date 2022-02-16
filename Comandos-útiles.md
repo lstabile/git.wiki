@@ -75,6 +75,7 @@ lulu:proyecto lstabile$ git commit -m "Primer commit"
 lulu:proyecto lstabile$ git log --oneline
 73b44ef (HEAD -> main) Primer commit
 ```
+En primer lugar iniciamos el repositorio dentro del directorio proyecto. Luego, agregamos un archivo llamado file.txt y lo agregamos al control de versiones. Por medio de la opción _status -s_ podemos ver de forma resumida los archivos modificados, en este caso _A_ indica que el mismo ha sido agregado (Add). Hacemos commit de proyecto y vemos a continuación el _log_ utilizando la opción _oneline_ de modo de verlo de forma resumida.
 
 
 
