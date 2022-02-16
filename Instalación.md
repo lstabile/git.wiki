@@ -1,5 +1,3 @@
-# Instalación
-
 Descargamos la herramienta del siguiente link [https://git-scm.com](https://git-scm.com) y seguimos los pasos de la instalación. Chequeamos que haya quedado correctamente instalado por medio del siguiente comando:
 
 ```console
@@ -7,9 +5,7 @@ lulu:~ lstabile$ git version
 git version 2.31.1
 ```
 
-
-
-## Ventajas
+# Ventajas
 
 * Permite regresar a versiones anteriores de forma sencilla y muy rápida.
 * Facilita el trabajo colaborativo.
@@ -17,10 +13,3 @@ git version 2.31.1
 * Reduce considerablemente los tiempos de deploy.
 * Las "branches" o ramas, permiten trabajar con una base de código paralela al proyecto en sí.
 
-# Comandos útiles
-
-### Ver estado 
-
-```console
-lulu:proyecto lstabile$ git status
-```
