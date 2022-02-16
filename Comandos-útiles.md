@@ -14,7 +14,7 @@ lulu:~ lstabile$ git config user.email
 lstabile@gmail.com
 ```
 
-# Iniciar un repositorio y ver el estado
+# Iniciar un repositorio y verificar el estado
 
 Iniciamos el repositorio dentro de un directorio que llamaremos _proyecto_.
 
@@ -45,5 +45,7 @@ No commits yet
 nothing to commit (create/copy files and use "git add" to track)
 ```
 
-# 
+# Ciclo para el primer commit
+
+
 
