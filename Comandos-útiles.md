@@ -1,3 +1,19 @@
+# Registrar un nuevo usuario
+
+```console
+lulu:~ lstabile$ git config --global user.name "lstabile"
+lulu:~ lstabile$ git config --global user.email "lstabile@gmail.com"
+```
+
+Verificamos las variables user.name y user.email con los siguientes comandos:
+
+```console
+lulu:~ lstabile$ git config user.name
+Luis Stábile
+lulu:~ lstabile$ git config user.email
+lstabile@gmail.com
+```
+
 # Iniciar un repositorio y ver el estado
 
 Iniciamos el repositorio dentro de un directorio que llamaremos _proyecto_.
@@ -28,4 +44,6 @@ No commits yet
 
 nothing to commit (create/copy files and use "git add" to track)
 ```
+
+# 
 
