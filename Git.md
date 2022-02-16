@@ -2,7 +2,7 @@
 
 Descargamos la herramienta del siguiente link [https://git-scm.com](https://git-scm.com) y seguimos los pasos de la instalación.
 
-`Ventajas`
+## Ventajas
 
 * Permite regresar a versiones anteriores de forma sencilla y muy rápida.
 * Facilita el trabajo colaborativo.
