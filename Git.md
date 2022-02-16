@@ -12,4 +12,4 @@ Descargamos la herramienta del siguiente link [https://git-scm.com](https://git-
 
 # Comandos útiles
 
-Ver estado > `git status` 
+* Ver estado > `git status` 
