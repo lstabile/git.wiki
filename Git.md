@@ -12,4 +12,8 @@ Descargamos la herramienta del siguiente link [https://git-scm.com](https://git-
 
 # Comandos útiles
 
-* Ver estado > `git status` 
+### Ver estado 
+
+```console
+lulu:proyecto lstabile$ git status
+```
