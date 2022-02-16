@@ -82,7 +82,9 @@ En primer lugar iniciamos el repositorio dentro del directorio proyecto. Luego, 
 A continuación creamos un repositorio remoto en GitHub. Simplemente vamos al sitio web y en _New_ elegimos _New Repository_. El mismo puede ser público o privado. Para subir nuestro proyecto allí debemos ejecutar el siguiente comando una vez realizado el commit.
 
 ```console
-
+lulu:proyecto lstabile$ git remote add origin https://github.com/lstabile/proyecto.git
+lulu:proyecto lstabile$ git branch -M main
+lulu:proyecto lstabile$ git push -u origin main
 ```
 
 
