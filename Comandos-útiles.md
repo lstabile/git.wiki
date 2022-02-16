@@ -83,8 +83,14 @@ A continuación creamos un repositorio remoto en GitHub. Simplemente vamos al si
 
 ```console
 lulu:proyecto lstabile$ git remote add origin https://github.com/lstabile/proyecto.git
-lulu:proyecto lstabile$ git branch -M main
 lulu:proyecto lstabile$ git push -u origin main
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 218 bytes | 218.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/lstabile/proyecto.git
+ * [new branch]      main -> main
+Branch 'main' set up to track remote branch 'main' from 'origin'.
 ```
 
 
