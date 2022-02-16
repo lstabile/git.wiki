@@ -77,5 +77,12 @@ lulu:proyecto lstabile$ git log --oneline
 ```
 En primer lugar iniciamos el repositorio dentro del directorio proyecto. Luego, agregamos un archivo llamado file.txt y lo agregamos al control de versiones. Por medio de la opción _status -s_ podemos ver de forma resumida los archivos modificados, en este caso _A_ indica que el mismo ha sido agregado (Add). Hacemos commit de proyecto y vemos a continuación el _log_ utilizando la opción _oneline_ de modo de verlo de forma resumida. En la línea vemos el identificador del commit, la rama (_main_) donde nos encontramos y el mensaje de commit. 
 
+# Crear repositorio remoto
+
+A continuación creamos un repositorio remoto en GitHub. Simplemente vamos al sitio web y en _New_ elegimos _New Repository_. El mismo puede ser público o privado. Para subir nuestro proyecto allí debemos ejecutar el siguiente comando una vez realizado el commit.
+
+```console
+
+```
 
 
