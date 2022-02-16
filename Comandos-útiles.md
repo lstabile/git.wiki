@@ -14,6 +14,20 @@ lulu:~ lstabile$ git config user.email
 lstabile@gmail.com
 ```
 
+# Definir el nombre de la **Rama Principal** como **main**
+
+Otros nombres utilizados son, aparte de main, trunk y development.
+
+```console
+lulu:~ lstabile$ git config --global init.defaultBranch main
+```
+
+En caso de no haberla definido previamente para el respositorio actual, lo podemos modificar a posteriori de la siguiente forma:
+
+```console
+lulu:proyecto lstabile$ git branch -m main
+```
+
 # Iniciar un repositorio y verificar el estado
 
 Iniciamos el repositorio dentro de un directorio que llamaremos _proyecto_.
@@ -46,6 +60,21 @@ nothing to commit (create/copy files and use "git add" to track)
 ```
 
 # Ciclo para el primer commit
+
+```console
+lulu:proyecto lstabile$ git init
+Initialized empty Git repository in /Users/lstabile/proyecto/.git/
+lulu:proyecto lstabile$ touch file.txt
+lulu:proyecto lstabile$ git add .
+lulu:proyecto lstabile$ git status -s
+A  file.txt
+lulu:proyecto lstabile$ git commit -m "Primer commit"
+[main (root-commit) 73b44ef] Primer commit
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 file.txt
+lulu:proyecto lstabile$ git log --oneline
+73b44ef (HEAD -> main) Primer commit
+```
 
 
 
