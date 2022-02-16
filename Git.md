@@ -9,3 +9,7 @@ Descargamos la herramienta del siguiente link [https://git-scm.com](https://git-
 * Permite respaldar tus proyectos en la nube (ej con github).
 * Reduce considerablemente los tiempos de deploy.
 * Las "branches" o ramas, permiten trabajar con una base de código paralela al proyecto en sí.
+
+# Comandos útiles
+
+Ver estado > `git status` 
