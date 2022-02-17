@@ -149,4 +149,31 @@ lulu:proyecto lstabile$ git log --oneline
 73b44ef (origin/main, origin/HEAD) Primer commit
 ```
 
+# Volver a un commit anterior 
 
+Es posible ir a un commit anterior dentro de una rama con el objetivo de modificarla. Esto lo realizamos con _git reset_. Por ejemplo:
+
+```console
+lulu:proyecto lstabile$ git reset 73b44ef
+lulu:proyecto lstabile$ git log --oneline
+73b44ef (HEAD -> main, origin/main, origin/HEAD) Primer commit
+```
+
+Luego de ir al commit 73b44ef, veremos que los archivos que se agregaron en commit posteriores aparecerán con U si hacemos _git status -s_. Con la opción --hard estos archivos desaparecen localmente. Luego, si quisiéramos deshacer el cambio necesitamos saber el identificador del commit posterior. Este lo podemos obtener por medio del comando _git reflog_.
+
+```console
+lulu:proyecto lstabile$ git log --oneline
+73b44ef (HEAD -> main, origin/main, origin/HEAD) Primer commit
+lulu:proyecto lstabile$ git reflog
+73b44ef (HEAD -> main, origin/main, origin/HEAD) HEAD@{0}: reset: moving to 73b44ef
+9dc559a HEAD@{1}: checkout: moving from 9dc559ac6b9ee0950750b0c5bd3537c9e5d68e7e to main
+9dc559a HEAD@{2}: checkout: moving from main to 9dc559a
+9dc559a HEAD@{3}: checkout: moving from 73b44ef1de8bc68c09bba46d0c3f2c7fcf83aeda to main
+73b44ef (HEAD -> main, origin/main, origin/HEAD) HEAD@{4}: checkout: moving from main to 73b44ef
+9dc559a HEAD@{5}: commit: agregamos .gitignore
+73b44ef (HEAD -> main, origin/main, origin/HEAD) HEAD@{6}: clone: from https://github.com/lstabile/proyecto.git
+lulu:proyecto lstabile$ git reset 9dc559a
+lulu:proyecto lstabile$ git log --oneline
+9dc559a (HEAD -> main) agregamos .gitignore
+73b44ef (origin/main, origin/HEAD) Primer commit
+```
