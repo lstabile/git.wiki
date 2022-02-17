@@ -115,10 +115,7 @@ origin	https://github.com/lstabile/proyecto.git (push)
 
 # Ignorar archivos o carpetas con gitignore
 
-Para no hacer seguimiento de carpetas o archivos, debemos crear el siguiente archivo:
-
-* .gitignore 
-Su estructura de ejemplo sería así:
+Para no hacer seguimiento de carpetas o archivos, debemos crear en el directorio raíz el archivo _.gitignore_. Su estructura de ejemplo sería así:
 
 ```file
 arhivo.js // Ignora el archivo en cuestion
