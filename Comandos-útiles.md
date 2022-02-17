@@ -151,6 +151,7 @@ lulu:proyecto lstabile$ git log --oneline
 
 # Volver a un commit anterior 
 
+## Git reset
 Es posible ir a un commit anterior dentro de una rama con el objetivo de modificarla. Esto lo realizamos con _git reset_. Por ejemplo:
 
 ```console
@@ -177,3 +178,26 @@ lulu:proyecto lstabile$ git log --oneline
 9dc559a (HEAD -> main) agregamos .gitignore
 73b44ef (origin/main, origin/HEAD) Primer commit
 ```
+
+`Cuidado:` tanto _git revert_ como _git reset_, deshacen commits anteriores. Si ya has subido tu commit a un repositorio remoto, se recomienda que **no uses git reset**, ya que reescribe el historial de commits. Esto puede hacer que trabajar en un repositorio con otros desarrolladores y mantener un historial consistente de commits sea muy difícil.
+
+`Solución:` Restaurar a la última versión remota 
+
+```console
+lulu:proyecto lstabile$ git pull origin NOMBRE_RAMA
+```
+
+## Git revert
+
+A diferencia de _git reset_, _git revert_ deshace los cambios realizados por un commit anterior creando un commit completamente nuevo, todo esto sin alterar el historial de commits. 
+
+[Fuente](https://www.atlassian.com/es/git/tutorials/undoing-changes/git-revert)
+
+### Ventajas
+
+Revert presenta dos ventajas importantes con respecto a reset: 
+1. En primer lugar, no cambia el historial del proyecto, lo que la convierte en una operación "segura" para los commit que ya se han publicado en un repositorio compartido.
+2. El comando git revert puede dirigirse a un solo commit en un punto arbitrario del historial, mientras que git reset solo puede volver hacia atrás desde el commit actual. Por ejemplo, si quisieras deshacer un commit anterior mediante git reset, tendrías que eliminar todas los commit que se hubieran realizado después del commit a la que va destinada la acción, eliminarla y, acto seguido, volver a hacer commit todas las commits posteriores.
+
+# Ramas
+
