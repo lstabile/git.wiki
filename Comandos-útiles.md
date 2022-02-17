@@ -136,6 +136,17 @@ lulu:proyecto lstabile$ git log --oneline
 73b44ef (HEAD, origin/main, origin/HEAD) Primer commit
 ```
 
-Notar que en este caso viajamos al commit 73b44ef pero el mismo no pertenece a ninguna rama. A diferencia de lo que teníamos antes con el commit 9dc559a que decía `(HEAD -> main)`, ahora el anterior dice solo `HEAD`. Esto quiere decir que no podemos hacer cambios sobre ese commit si abrir una rama (pues es un _detached HEAD_) o de lo contrario todo lo que hagamos a partir de ahí será descartado. Por esta razón lo más común es que el checkout lo usaremos generalmente solo para viajar en el tiempo, revisar el commit pero sin hacer cambios.
+Notar que en este caso viajamos al commit 73b44ef pero el mismo no pertenece a ninguna rama. A diferencia de lo que teníamos antes con el commit 9dc559a que decía `(HEAD -> main)`, ahora el anterior dice solo `HEAD`. Esto quiere decir que no podemos hacer cambios sobre ese commit si abrir una rama (pues es un _detached HEAD_) o de lo contrario todo lo que hagamos a partir de ahí será descartado. Por esta razón lo más común es que el checkout lo usaremos generalmente solo para viajar en el tiempo, revisar el commit pero sin hacer cambios. Para volver a la rama main ejecutamos _git checkout main_.
+
+```console
+lulu:proyecto lstabile$ git checkout main
+Previous HEAD position was 73b44ef Primer commit
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+lulu:proyecto lstabile$ git log --oneline
+9dc559a (HEAD -> main) agregamos .gitignore
+73b44ef (origin/main, origin/HEAD) Primer commit
+```
 
 
