@@ -179,6 +179,8 @@ lulu:proyecto lstabile$ git log --oneline
 73b44ef (origin/main, origin/HEAD) Primer commit
 ```
 
+![git reset](https://github.com/lstabile/git/blob/main/images/reset.png?raw=true)
+
 `Cuidado:` tanto _git revert_ como _git reset_, deshacen commits anteriores. Si ya has subido tu commit a un repositorio remoto, se recomienda que **no uses git reset**, ya que reescribe el historial de commits. Esto puede hacer que trabajar en un repositorio con otros desarrolladores y mantener un historial consistente de commits sea muy difícil.
 
 `Solución:` Restaurar a la última versión remota 
