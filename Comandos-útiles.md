@@ -95,4 +95,7 @@ Branch 'main' set up to track remote branch 'main' from 'origin'.
 
 # Clonar un repositorio
 
+```console
+lulu:proyecto lstabile$ git clone origin https://github.com/lstabile/proyecto.git
+```
 
