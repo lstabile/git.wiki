@@ -241,6 +241,14 @@ Luego, para subir el branch al repositorio remoto ejecutamos:
 lulu:proyecto lstabile$ git push --set-upstream origin NOMBRE_RAMA
 ```
 
+## Eliminar una rama
+
+Para eliminar una rama ejecutamos:
+
+```console
+lulu:proyecto lstabile$ git branch -d NOMBRE_RAMA
+```
+
 ## Merge
 
 Para realizar el _merge_ (unir dos ramas) debemos posicionarnos en la rama que va a recibir los cambios de otra. Por ejemplo en la main.
@@ -258,6 +266,10 @@ Fast-forward
  create mode 100644 .env
  create mode 100644 file.txt
 ```
+
+Notar arriba el **Fast-forward** lo cual quiere decir que no hubieron conflictos al hacer el merge.
+
+## Solucionando conflictos del _merge_
 
 
  
