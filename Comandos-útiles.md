@@ -193,7 +193,7 @@ lulu:proyecto lstabile$ git pull origin NOMBRE_RAMA
 
 A diferencia de _git reset_, _git revert_ deshace los cambios realizados por un commit anterior creando un commit completamente nuevo, todo esto sin alterar el historial de commits. 
 
-![git reset](https://github.com/lstabile/git/blob/main/images/revert.svg?raw=true)
+![git revert](https://github.com/lstabile/git/blob/main/images/revert.png?raw=true)
 
 [Fuente](https://www.atlassian.com/es/git/tutorials/undoing-changes/git-revert)
 
