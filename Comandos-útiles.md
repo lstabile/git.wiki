@@ -203,5 +203,13 @@ Revert presenta dos ventajas importantes con respecto a reset:
 1. En primer lugar, no cambia el historial del proyecto, lo que la convierte en una operación "segura" para los commit que ya se han publicado en un repositorio compartido.
 2. El comando git revert puede dirigirse a un solo commit en un punto arbitrario del historial, mientras que git reset solo puede volver hacia atrás desde el commit actual. Por ejemplo, si quisieras deshacer un commit anterior mediante git reset, tendrías que eliminar todas los commit que se hubieran realizado después del commit a la que va destinada la acción, eliminarla y, acto seguido, volver a hacer commit todas las commits posteriores.
 
+# Eliminar un archivo bajo control de versiones
+
+Para eliminar un archivo que ya fue commiteado ejecutamos el comando de abajo. De esta forma lo sacamos del control de versiones pero el mismo no se elimina local. Quedaría si ejecutamos _git status -s_ con ?? al lado del nombre. Luego podemos agregarlo a .gitignore si quisiéramos.
+
+```console
+lulu:proyecto lstabile$ git rm --cached <PATH-TO-FILE>
+```
+
 # Ramas
 
