@@ -213,4 +213,10 @@ lulu:proyecto lstabile$ git rm --cached <PATH-TO-FILE>
 
 # Ramas (Branches)
 
+Las ramas nos permiten copiar el proyecto y seguir el desarrollo en paralelo. Para saber en que rama estamos ejecutamos el siguiente comando.
+
+```console
+lulu:git-doc lstabile$ git branch
+* main
+```
 
