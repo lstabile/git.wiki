@@ -191,7 +191,7 @@ lulu:proyecto lstabile$ git pull origin NOMBRE_RAMA
 
 ## Git revert
 
-A diferencia de _git reset_, _git revert_ deshace los cambios realizados por un commit anterior creando un commit completamente nuevo, todo esto sin alterar el historial de commits. 
+A diferencia de _git reset_, _git revert_ deshace los cambios realizados por un commit (**elimina el commit**) anterior creando un commit completamente nuevo, todo esto sin alterar el historial de commits. Ver la diferencia en las imágenes de abajo. Por un lado el reset nos lleva a ese commit y por otro el revert elimina ese en cuestión y crea un nuevo commit "al final de la rama". 
 
 ![git revert](https://github.com/lstabile/git/blob/main/images/revert.png?raw=true)
 
@@ -211,5 +211,6 @@ Para eliminar un archivo que ya fue commiteado ejecutamos el comando de abajo. D
 lulu:proyecto lstabile$ git rm --cached <PATH-TO-FILE>
 ```
 
-# Ramas
+# Ramas (Branches)
+
 
