@@ -213,10 +213,52 @@ lulu:proyecto lstabile$ git rm --cached <PATH-TO-FILE>
 
 # Ramas (Branches)
 
-Las ramas nos permiten copiar el proyecto y seguir el desarrollo en paralelo. Para saber en que rama estamos ejecutamos el siguiente comando.
+Las ramas nos permiten copiar el proyecto y seguir desarrollos en paralelo. Para saber en que rama estamos ejecutamos el siguiente comando.
 
 ```console
 lulu:git-doc lstabile$ git branch
 * main
 ```
+
+Para crear una nueva rama y  movernos a la misma ejecutamos los siguientes comandos dado que por defecto seguiremos en la misma que estábamos. Lo podemos corroborar con _git branch_.
+
+```console
+lulu:proyecto lstabile$ git branch
+* main
+lulu:proyecto lstabile$ git branch NOMBRE_RAMA
+lulu:proyecto lstabile$ git branch
+  NOMBRE_RAMA
+* main
+lulu:proyecto lstabile$ git checkout NOMBRE_RAMA
+Switched to branch 'NOMBRE_RAMA'
+```
+
+Si en el branch ejecutamos _git log --oneline_ veremos la información media entreverada pero con la opción _--graph_ se aprecia bastante mejor las ramas.
+
+Luego, para subir el branch al repositorio remoto ejecutamos:
+
+```console
+lulu:proyecto lstabile$ git push --set-upstream origin NOMBRE_RAMA
+```
+
+## Merge
+
+Para realizar el _merge_ (unir dos ramas) debemos posicionarnos en la rama que va a recibir los cambios de otra. Por ejemplo en la main.
+
+```console
+lulu:proyecto lstabile$ git branch
+  NOMBRE_RAMA
+* main
+lulu:proyecto lstabile$ git merge NOMBRE_RAMA
+Updating 79e8f47..b534bb4
+Fast-forward
+ .env     | 0
+ file.txt | 0
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 .env
+ create mode 100644 file.txt
+```
+
+
+ 
 
