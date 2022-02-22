@@ -287,4 +287,30 @@ Los _tags_ sirven para hacer versiones de nuestro proyecto. La sintaxis es la si
 lulu:proyecto lstabile$ git tag 1.0 -m "Version 1.0"
 ```
 
-Para ver todos los tags de un proyecto simplemente ejecutamos _git tag_. 
+Para ver todos los tags de un proyecto simplemente ejecutamos _git tag_. También podemos verlo con _git log --oneline_ o mejor con:
+
+ ```console
+lulu:proyecto lstabile$ git show 1.0
+```
+
+Para borrar un tag ejecutamos:
+
+ ```console
+lulu:proyecto lstabile$ git tag -d 1.0
+```
+
+Siendo 1.0 el nombre de la versión del tag. 
+
+Podemos hacer un tag también de un commit anterior con:
+
+ ```console
+lulu:proyecto lstabile$ git tag -a NOMBRE_TAG ID_COMMIT -m "Comentario del tag"
+```
+
+Para poder subirlo al repositorio debemos especificarlo de forma explícita con la opción _--tag_.
+
+```console
+lulu:proyecto lstabile$ git push --tag
+```
+
+
