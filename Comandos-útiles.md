@@ -271,6 +271,17 @@ Notar arriba el **Fast-forward** lo cual quiere decir que no hubieron conflictos
 
 ## Solucionando conflictos del _merge_
 
+Resolvemos el conflicto o bien utilizando la herramienta de visual studio code o a mano. Luego de solucionado siempre hay que hacer un commit para que quede actualizado en el repositorio local. 
 
- 
+Luego chequeamos que todo haya quedado bien con:
+
+```console
+lulu:proyecto lstabile$ git log --oneline --all --graph
+```
+
+# Tags
+
+Los tags sirven para hacer versiones de nuestro código. 
+
+
 
