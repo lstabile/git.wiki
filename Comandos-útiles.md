@@ -307,7 +307,7 @@ Podemos hacer un tag también de un commit anterior con:
 lulu:proyecto lstabile$ git tag -a NOMBRE_TAG ID_COMMIT -m "Comentario del tag"
 ```
 
-Para poder subirlo al repositorio debemos especificarlo de forma explícita con la opción _--tag_.
+Para poder subirlo al repositorio remoto debemos especificarlo de forma explícita con la opción _--tag_.
 
 ```console
 lulu:proyecto lstabile$ git push --tag
