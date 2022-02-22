@@ -281,7 +281,10 @@ lulu:proyecto lstabile$ git log --oneline --all --graph
 
 # Tags
 
-Los tags sirven para hacer versiones de nuestro código. 
+Los _tags_ sirven para hacer versiones de nuestro proyecto. La sintaxis es la siguiente: 
 
+```console
+lulu:proyecto lstabile$ git tag 1.0 -m "Version 1.0"
+```
 
-
+Para ver todos los tags de un proyecto simplemente ejecutamos _git tag_. 
