@@ -313,4 +313,11 @@ Para poder subirlo al repositorio remoto debemos especificarlo de forma explíci
 lulu:proyecto lstabile$ git push --tag
 ```
 
+# Pull
+
+```console
+lulu:proyecto lstabile$ git 
+```
+
+
 
