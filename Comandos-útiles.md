@@ -313,6 +313,16 @@ Para poder subirlo al repositorio remoto debemos especificarlo de forma explíci
 lulu:proyecto lstabile$ git push --tag
 ```
 
+# Push 
+
+Al ejecutar el comando `git push` estaremos subiendo todos los cambios locales a un repositorio remoto de GitHub. Para esto tenemos que estar enlazados con ese servidor remoto. Para verificarlo podemos ejecutar:
+
+```console
+lulu:proyecto lstabile$ git remote -v
+origin	https://github.com/lstabile/proyecto.git (fetch)
+origin	https://github.com/lstabile/proyecto.git (push)
+```
+
 # Pull
 
 ```console
