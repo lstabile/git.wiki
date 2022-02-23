@@ -323,10 +323,19 @@ origin	https://github.com/lstabile/proyecto.git (fetch)
 origin	https://github.com/lstabile/proyecto.git (push)
 ```
 
-# Pull
+Luego ejecutamos:
 
 ```console
-lulu:proyecto lstabile$ git 
+lulu:proyecto lstabile$ git push
+```
+
+# Pull
+
+Cuando realizamos cambios directamente en github pero no de forma local, es esencial realizar un `pull`, donde descargaremos los cambios realizados para seguir trabajando normalmente. Es importante estar enlazados remotamente, puedes verificar con: `git remote -v` y luego ejecuta:
+
+```console
+lulu:proyecto lstabile$ git pull
+Already up to date.
 ```
 
 
