@@ -15,3 +15,7 @@ git version 2.31.1
 * Reduce considerablemente los tiempos de deploy.
 * Las "branches" o ramas, permiten trabajar con una base de código paralela al proyecto en sí.
 
+# Instalación de Certificados
+
+https://stackoverflow.com/questions/9072376/configure-git-to-accept-a-particular-self-signed-server-certificate-for-a-partic
+
