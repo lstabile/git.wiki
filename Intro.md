@@ -19,3 +19,5 @@ git version 2.31.1
 
 https://stackoverflow.com/questions/9072376/configure-git-to-accept-a-particular-self-signed-server-certificate-for-a-partic
 
+Podemos ignorar el chequeo de certificados con `git config --global http.sslVerify false` pero no es recomendable.
+
