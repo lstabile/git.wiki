@@ -1,3 +1,5 @@
+# Instalación
+
 Descargamos la herramienta del siguiente link [https://git-scm.com](https://git-scm.com) y seguimos los pasos de la instalación. Chequeamos que haya quedado correctamente instalado por medio del siguiente comando:
 
 ```console
